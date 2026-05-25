@@ -1,0 +1,842 @@
+[
+  {
+    "id": "sig-2026-05-25-tech-001",
+    "module": "tech_trend",
+    "title": "双 Agent 生成本构模型",
+    "content": "arXiv 于 2026-05-22 发布论文，提出用 Creator agent 生成材料本构模型，再由 Inspector agent 按九类物理约束审查并反馈修改。论文在脑组织、实验橡胶和合成橡胶数据上测试，显示加入 Inspector 后，导出的模型物理约束满足率提升。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.23754",
+    "source_date": "2026-05-22",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于鸿之微应自研，材料 Agent 的物理约束审查器和仿真结果校验逻辑必须掌握在自己手里。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-002",
+    "module": "tech_trend",
+    "title": "Gemini 3.5 强化长程 Agent",
+    "content": "Google 于 2026-05-19 发布 Gemini 3.5 Flash，强调面向复杂 agentic workflows、长程任务、代码和工具调用。官方称其可结合 Antigravity harness 执行多步工作流，并支持并行子 Agent 完成复杂任务。",
+    "source": "Google 官方博客",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "属于可直接采购或调用，通用模型大脑不宜自研，应把投入集中在材料任务分解和工具调用可靠性上。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-003",
+    "module": "tech_trend",
+    "title": "Gemini 托管 Agent 沙箱上线",
+    "content": "Google 于 2026-05-19 推出 Gemini API Managed Agents，允许开发者通过 API 启动可推理、调用工具、执行代码的隔离 Linux 环境。该能力支持持久文件状态、AGENTS.md 和 SKILL.md，用于定义可版本化的自定义 Agent。",
+    "source": "Google 官方博客",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于可直接采购或调用，沙箱、会话状态和基础 harness 可外采，自研重点应放在 Nanodcal/RESCU/MOMAP 的工具协议层。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-004",
+    "module": "tech_trend",
+    "title": "Gemini for Science 发布",
+    "content": "Google 于 2026-05-19 发布 Gemini for Science，包含 Hypothesis Generation、Computational Discovery、Literature Insights 等实验工具。其 Science Skills 集成 UniProt、AlphaFold Database、AlphaGenome API、InterPro 等科学数据库和工具，面向科研工作流加速。",
+    "source": "Google 官方博客",
+    "source_url": "https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_model"
+    ],
+    "strength": "strong",
+    "implication": "属于等待开源成熟并局部自研，通用科学 Agent 可跟踪外部进展，但材料专用 Skill、数据源和评价函数必须自建。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-005",
+    "module": "tech_trend",
+    "title": "Co-Scientist 论文发布",
+    "content": "Nature 于 2026-05-19 发布 Co-Scientist 论文，该系统是基于 Gemini 的多 Agent 科学假设生成系统。系统包含生成、批判、排序、演化等机制，并在药物再定位、靶点发现和抗菌耐药机制解释中做了实验验证。",
+    "source": "Nature",
+    "source_url": "https://www.nature.com/articles/s41586-026-10644-y",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "属于鸿之微应自研，材料 Agent 应形成“假设生成、仿真验证、排序、反思”的闭环，而不是只做聊天式助手。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-006",
+    "module": "tech_trend",
+    "title": "ERA 自动生成科研代码",
+    "content": "Nature 于 2026-05-19 发布 ERA 论文，系统使用 LLM 和 Tree Search 创建专家级科研软件，以优化给定质量指标。Google Research 同日说明 ERA 已用于 Computational Discovery，并可搜索文献、写代码、组合方法和评估结果。",
+    "source": "Nature / Google Research",
+    "source_url": "https://www.nature.com/articles/s41586-026-10658-6",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于等待开源成熟，鸿之微可先借鉴“代码生成 + 自动评估 + 搜索优化”的范式，用于仿真流程和材料筛选脚本生成。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-007",
+    "module": "tech_trend",
+    "title": "ColPackAgent 接入 MCP",
+    "content": "arXiv 于 2026-05-15 发布 ColPackAgent，提出用 MCP tool server 暴露 Monte Carlo 模拟工具，并用 agent skill 固化胶体堆积模拟流程。论文显示，通用 LLM Agent 若缺少领域工具和工作流约束，容易停留在描述流程而非实际执行。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.15625",
+    "source_date": "2026-05-15",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于鸿之微应自研，Nanodcal、RESCU、MOMAP 应优先被封装成 MCP 工具和可复用 Skill。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-008",
+    "module": "tech_trend",
+    "title": "ML 势函数指导超高温陶瓷",
+    "content": "arXiv 于 2026-05-15 发布论文，提出用机器学习原子间势函数指导超难熔多组分陶瓷共晶点判断。该方法在 Ti-B-C 体系中验证，核心是用接近 ab initio 精度的神经网络势函数处理液相场景。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.16091",
+    "source_date": "2026-05-15",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "medium",
+    "implication": "属于等待开源成熟，鸿之微应观察特定材料体系的 ML 势函数应用，把自研工具用于校准和验证。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-009",
+    "module": "tech_trend",
+    "title": "Rongzai Agent 自动精修中子衍射",
+    "content": "arXiv 于 2026-05-13 发布 Rongzai Agent，系统结合 LLM、专门知识库和 GSAS-II 精修引擎，自动完成中子衍射 Rietveld 精修。论文称该 Agent 已部署在中国散裂中子源，并开放外部注册。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.13911",
+    "source_date": "2026-05-13",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于鸿之微应自研，这是“专业软件 + 知识库 + Agent 调度”的直接范例，适合映射到自研仿真引擎。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-010",
+    "module": "tech_trend",
+    "title": "MatterSim-MT 多任务材料模型",
+    "content": "Microsoft Research 于 2026-05-12 介绍 MatterSim-MT，arXiv 论文发布日期为 2026-05-08。该模型预训练于 3500 万个第一性原理标注结构，覆盖能量、力、应力、Bader 电荷、磁矩、Born 有效电荷和介电矩阵等多类性质。",
+    "source": "Microsoft Research",
+    "source_url": "https://www.microsoft.com/en-us/research/blog/advancing-ai-for-materials-with-mattersim-experimental-synthesis-faster-simulation-and-multi-task-models/",
+    "source_date": "2026-05-12",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "financing"
+    ],
+    "strength": "strong",
+    "implication": "属于等待开源成熟并自研适配，通用材料基础模型可外部跟踪，但高精度数据、微调和验证闭环要靠自研仿真引擎。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-011",
+    "module": "tech_trend",
+    "title": "SLayerGen 生成层状晶体",
+    "content": "arXiv 于 2026-05-07 发布 SLayerGen，用于生成满足任意空间群或层群约束的晶体结构。论文重点面向二维超导、薄膜半导体、催化表面等 diperiodic materials，并提出层群对称性的表示和评估方法。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.08262",
+    "source_date": "2026-05-07",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "medium",
+    "implication": "属于等待开源成熟，若鸿之微切入二维材料、薄膜和表面催化，应把层群约束纳入生成模型评估体系。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-012",
+    "module": "tech_trend",
+    "title": "电子描述符进入逆向设计",
+    "content": "arXiv 于 2026-05-02 发布论文，提出联合生成晶体结构和局域电子描述符的扩散框架。论文使用 Bader 电荷和 atomic DOS 作为代表性描述符，在带隙和形成能条件生成任务上提升结构有效性和目标命中。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.01286",
+    "source_date": "2026-05-02",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "medium",
+    "implication": "属于鸿之微应自研，电子结构描述符正好来自第一性原理计算，应作为鸿之微材料生成 Agent 的差异化数据资产。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-tech-013",
+    "module": "tech_trend",
+    "title": "DeepSeek 缓存命中价格下调",
+    "content": "DeepSeek API 文档显示，V4 系列支持 1M 上下文、384K 最大输出、JSON Output 和 Tool Calls。其定价页注明，所有模型的输入缓存命中价格自 2026-04-26 12:15 UTC 起降至发布价的十分之一。",
+    "source": "DeepSeek API Docs",
+    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "source_date": "2026-04-26",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "business_process",
+      "business_model"
+    ],
+    "strength": "strong",
+    "implication": "属于可直接采购或调用，长文献、仿真日志和客户资料分析应优先使用低成本模型路由，而不是自研通用大模型。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-001",
+    "module": "value_flow",
+    "title": "AI材料走向候选物交付",
+    "content": "Kemira 与 CuspAI 于 2026-05-21 宣布，双方用生成式 AI 设计用于去除饮用水和工艺水中 PFAS 的新材料。项目在约 6 个月内搜索约 300 万亿种候选结构，交付 5000 多个带完整性质数据的新材料设计，并筛选出约 20 个优先候选进入进一步开发和测试。",
+    "source": "Kemira Oyj / Cision",
+    "source_url": "https://news.cision.com/kemira-oyj/r/new-ai-designed-materials-show-promising-potential-to-remove--forever-chemicals--from-drinking-water%2Cc4351166",
+    "source_date": "2026-05-21",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "强支持“价值向做迁移”，落在“材料研发服务→材料成果交付”之间，客户买的是符合工业约束的候选材料，而不是单纯计算结果。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-002",
+    "module": "value_flow",
+    "title": "药企为设计-实验闭环付费",
+    "content": "Incyte 与 Genesis Molecular AI 于 2026-05-20 扩大战略合作，用 Incyte 的专有实验数据训练 Genesis 的 GEMS 平台。Genesis 将获得 1.2 亿美元前期对价，并有机会获得按项目计算的开发、监管和销售里程碑付款及销售分成。",
+    "source": "Incyte Investor Relations",
+    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-and-genesis-expand-molecular-ai-collaboration-accelerate",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "business_model",
+      "financing",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "支持“价值向做迁移”，虽是药物领域但机制相同，付费从软件许可转向“数据+模型+设计-制造-测试循环”的成果里程碑，落在“材料研发服务/成果交付”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-003",
+    "module": "value_flow",
+    "title": "自动化材料实验设施获重注",
+    "content": "Dunia Innovations 于 2026-05-20 宣布规划 6000 平方米、2.8 亿欧元的 Berlin GigaLab，用于工业化 AI 驱动材料发现。该设施计划整合自主实验、AI 设计、数字仿真和工业级表征，服务储能、催化、半导体、清洁制造和关键原材料替代等场景。",
+    "source": "Tech.eu",
+    "source_url": "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "financing",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "强支持“价值向做迁移”，资本正在投向实验验证产能而非单纯算法平台，落在“材料研发服务→材料成果交付”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-004",
+    "module": "value_flow",
+    "title": "电池AI平台接入湿实验",
+    "content": "Molecular Universe 于 2026-05-13 发布 MU-3.0 和 MU-StarSeeker，将材料发现从 AI 辅助研究升级为 Agent 管理的工作流自动化。新版本覆盖锂/钠体系，连接干实验和自主实验室 A-labs，并提供云端、本地和 in-a-box 企业部署。",
+    "source": "Business Wire",
+    "source_url": "https://www.businesswire.com/news/home/20260513965558/en/Molecular-Universe-Introduces-MU-StarSeeker-an-Agent-Managed-AI-Platform-as-Part-of-its-Latest-Frontier-Workflow-Automation-MU-3.0-Release",
+    "source_date": "2026-05-13",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "支持“价值向做迁移”，付费点从搜索/预测工具上移到配方优化、性能预测、制造质量指导和实验闭环，落在“材料计算服务→材料研发服务”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-005",
+    "module": "value_flow",
+    "title": "AI预测进入实验合成验证",
+    "content": "Microsoft Research 于 2026-05-12 发布 MatterSim 更新，称此前用 MatterSim-v1 筛选高导热材料后，已实验合成四方 TaP 并测得接近硅的热导率。更新还包括推理加速、与 LAMMPS 集成，以及多任务材料基础模型 MatterSim-MT。",
+    "source": "Microsoft Research",
+    "source_url": "https://www.microsoft.com/en-us/research/blog/advancing-ai-for-materials-with-mattersim-experimental-synthesis-faster-simulation-and-multi-task-models/",
+    "source_date": "2026-05-12",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "支持“从算到做”，但仍偏研究验证，落在“材料计算服务→材料研发服务”，说明计算模型的商业价值取决于能否接上实验确认。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-006",
+    "module": "value_flow",
+    "title": "TechBio强调端到端平台",
+    "content": "Recursion 于 2026-05-06 发布一季度业绩，强调其 Recursion OS 是覆盖生物学、化学和临床开发的 AI 原生端到端平台。公司披露自动化生物和化学实验室在工业规模生成专有数据，并报告多个平台衍生项目的临床进展。",
+    "source": "Recursion Investor Relations",
+    "source_url": "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-first-quarter-financial-results-and-provides/",
+    "source_date": "2026-05-06",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "支持“价值向做迁移”，药物发现的价值叙事已经从软件工具转向端到端研发资产，映射到材料领域就是“材料研发服务/成果交付”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-007",
+    "module": "value_flow",
+    "title": "软件收入弱于发现收入",
+    "content": "Schrödinger 于 2026-05-05 发布一季度业绩，披露软件收入为 3560 万美元，同比下降 21%，原因包括向托管软件许可转型；药物发现收入为 2290 万美元，高于上年同期 1020 万美元。公司还宣布计划在夏季发布 agentic AI co-scientist Bunsen，用于自动执行复杂分子发现工作流。",
+    "source": "Schrödinger Investor Relations",
+    "source_url": "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-First-Quarter-2026-Financial-Results/default.aspx",
+    "source_date": "2026-05-05",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "business_model",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "支持“价值向做迁移”，传统计算软件公司也在把增长叙事从许可证转向托管平台、自动化工作流和发现收入，落在“材料计算服务→材料研发服务”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-008",
+    "module": "value_flow",
+    "title": "钠电进入大规模交付",
+    "content": "CATL 于 2026-05-06 宣布与海博思创签署三年 60GWh 钠离子储能电池合作协议。公告称双方将在技术研发、产品应用和项目落地等方面合作，并将该协议定位为钠离子电池大规模产业化的重要节点。",
+    "source": "CATL",
+    "source_url": "https://www.catl.com/en/news/6812.html",
+    "source_date": "2026-05-06",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "间接支持“价值向做迁移”，材料创新最终预算落到可量产、可交付、可部署的产品体系，落在“材料成果交付”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-value-009",
+    "module": "value_flow",
+    "title": "材料AI进入研发与销售运营",
+    "content": "Syensqo 于 2026-04-28 宣布与 Microsoft 进入新阶段合作，重点是在 Research & Innovation、销售和商业活动中规模化 AI 用例。报道称其目标是连接实验数据、仿真、科学文献、客户洞察和商业情报，以加速从想法到商业化的路径。",
+    "source": "Plastech Vortal",
+    "source_url": "https://www.plastech.biz/en/news/Syensqo-to-scale-AI-driven-discovery-and-growth-with-22172",
+    "source_date": "2026-04-28",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "支持“价值向做迁移”，AI不只服务研发计算，还进入客户洞察和商业化流程，落在“材料研发服务→成果交付”的组织流程层。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-001",
+    "module": "competitor",
+    "title": "CuspAI交付PFAS候选材料",
+    "content": "Kemira 与 CuspAI 于 2026-05-21 宣布，双方用生成式 AI 设计用于去除饮用水和工艺水中 PFAS 的新材料。项目在约 6 个月内搜索约 300 万亿种候选结构，交付 5000 多个带完整性质数据的新材料设计，并筛选出约 20 个优先候选进入进一步开发和测试。",
+    "source": "Kemira",
+    "source_url": "https://www.kemira.com/news-and-stories/newsroom/releases/new-ai-designed-materials-show-promising-potential-to-remove-forever-chemicals-from-drinking-water-in-industry-first-breakthrough/",
+    "source_date": "2026-05-21",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "CuspAI 正明显向“做”阵营靠拢，威胁等级高；它已经从模型设计走到工业约束下的候选材料交付，直接压缩鸿之微“从算到做”的差异化空间。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-002",
+    "module": "competitor",
+    "title": "Genesis获Incyte重金合作",
+    "content": "Incyte 与 Genesis Molecular AI 于 2026-05-20 扩大战略合作，用 Incyte 的专有实验数据训练 Genesis 的 GEMS 平台。Genesis 将获得 1.2 亿美元前期对价，并有机会获得按项目计算的开发、监管和销售里程碑付款及销售分成。",
+    "source": "Incyte Investor Relations",
+    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-and-genesis-expand-molecular-ai-collaboration-accelerate",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "business_model",
+      "financing",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Genesis 正向“做”阵营靠拢，威胁等级中；虽然聚焦药物，但其“数据+模型+设计-制造-测试循环+里程碑付款”是材料 AI 商业模式的强参照。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-003",
+    "module": "competitor",
+    "title": "Dunia规划AI材料GigaLab",
+    "content": "Dunia Innovations 于 2026-05-20 披露规划建设 6000 平方米、2.8 亿欧元的 Berlin GigaLab，用于工业化 AI 驱动材料发现。该设施将整合自主实验、AI 设计、数字仿真和工业级表征，服务电池、半导体、催化剂等方向。",
+    "source": "Tech.eu",
+    "source_url": "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "financing",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Dunia 正高速向“做”阵营靠拢，威胁等级高；其实验验证基础设施会把竞争焦点从算法能力推向可规模化实验交付能力。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-004",
+    "module": "competitor",
+    "title": "Google发布科学Agent体系",
+    "content": "Google 于 2026-05-19 发布 Gemini for Science，覆盖假设生成、计算发现和文献洞察等科研工作流。其 Science Skills 集成 UniProt、AlphaFold Database、AlphaGenome API、InterPro 等科学工具和数据库。",
+    "source": "Google 官方博客",
+    "source_url": "https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Google 正从通用 AI 向科研执行层渗透，威胁等级中；其强项在通用科学 Agent，鸿之微必须用材料专用工具链和仿真可信度区隔。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-005",
+    "module": "competitor",
+    "title": "Co-Scientist论文正式发表",
+    "content": "Nature 于 2026-05-19 发布 Google Co-Scientist 论文，该系统是基于 Gemini 的多 Agent 科学假设生成系统。系统包含生成、批判、排序、演化等机制，并在药物再定位、靶点发现和抗菌耐药机制解释中做了实验验证。",
+    "source": "Nature",
+    "source_url": "https://www.nature.com/articles/s41586-026-10644-y",
+    "source_date": "2026-05-19",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Google 的科学 Agent 已从概念走向论文验证，威胁等级中；鸿之微应避免做泛科研助手，重点建立“假设生成-仿真验证-实验建议”的材料闭环。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-006",
+    "module": "competitor",
+    "title": "晶泰生态项目成功IPO",
+    "content": "晶泰科技于 2026-05-13 发布信息称，其早期投资与生态赋能项目剂泰科技在港交所挂牌，IPO 募资超 21 亿港元。晶泰称其深度参与剂泰科技的创业构想、团队组建与早期技术赋能，并将其视为生态平台型模式的价值兑现。",
+    "source": "晶泰科技",
+    "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%94%9F%E6%80%81%E8%B5%8B%E8%83%BD%E9%A1%B9%E7%9B%AE%E5%89%82%E6%B3%B0%E7%A7%91%E6%8A%80%E6%88%90%E5%8A%9Fipo%EF%BC%8C%E4%BA%A7%E4%B8%9A%E7%A8%80%E7%BC%BA%E7%94%9F%E6%80%81/",
+    "source_date": "2026-05-13",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "business_model",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "晶泰已从工具平台走向“技术平台+生态孵化+资本兑现”，威胁等级高；鸿之微若只停留在软件收入，会在资本叙事上明显弱于平台型公司。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-007",
+    "module": "competitor",
+    "title": "MU发布材料Agent平台",
+    "content": "Molecular Universe 于 2026-05-13 发布 MU-3.0 和 MU-StarSeeker。该平台将材料发现从 AI 辅助研究升级为 Agent 管理的工作流自动化，覆盖分子搜索、配方优化、性能预测、制造质量指导，并连接自主实验室 A-labs。",
+    "source": "Business Wire",
+    "source_url": "https://www.businesswire.com/news/home/20260513965558/en/Molecular-Universe-Introduces-MU-StarSeeker-an-Agent-Managed-AI-Platform-as-Part-of-its-Latest-Frontier-Workflow-Automation-MU-3.0-Release",
+    "source_date": "2026-05-13",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Molecular Universe 正快速向“做”阵营靠拢，威胁等级高；其把电池材料 Agent、湿实验闭环和企业部署打包，直接对标材料研发服务型产品。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-008",
+    "module": "competitor",
+    "title": "Microsoft推进MatterSim",
+    "content": "Microsoft Research 于 2026-05-12 发布 MatterSim 更新，包括实验合成验证、推理加速、LAMMPS 集成和多任务模型 MatterSim-MT。Microsoft 称其已用 MatterSim-v1 筛选高导热材料，并实验合成四方 TaP、测得接近硅的热导率。",
+    "source": "Microsoft Research",
+    "source_url": "https://www.microsoft.com/en-us/research/blog/advancing-ai-for-materials-with-mattersim-experimental-synthesis-faster-simulation-and-multi-task-models/",
+    "source_date": "2026-05-12",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Microsoft 正从模型基础设施走向实验验证，威胁等级中；鸿之微不能只强调第一性原理精度，还要把自研引擎嵌入可验证材料发现流程。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-009",
+    "module": "competitor",
+    "title": "深度原理联手沐曦",
+    "content": "证券时报援引人民财讯 2026-05-11 消息称，沐曦股份与深度原理推进战略合作，围绕化工行业工业冷却液研发场景，联合打造“AI建模+高性能计算+实验验证”闭环体系。双方以高性能工业冷却液分子与候选体系的发现、筛选和验证为起点，探索 AI 基建关键材料研发路径。",
+    "source": "证券时报 / 人民财讯",
+    "source_url": "https://stock.stockstar.com/IG2026051100015277.shtml",
+    "source_date": "2026-05-11",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "financing",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "深度原理正从模型与平台向“做”阵营靠拢，威胁等级高；其与 GPU 厂商绑定关键材料场景，会直接抢占鸿之微“AI材料+国产算力”的融资叙事。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-010",
+    "module": "competitor",
+    "title": "Periodic洽谈巨额融资",
+    "content": "Forbes 于 2026-05-07 报道，Periodic Labs 正在洽谈至少 5 亿美元融资，估值约 75 亿美元。报道称公司希望通过自动化实验室运行大量物理和化学实验，快速迭代发现新材料。",
+    "source": "Forbes",
+    "source_url": "https://www.forbes.com/sites/iainmartin/2026/05/07/former-openai-researcher-to-raise-500-million-for-ai-science-startup/",
+    "source_date": "2026-05-07",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "Periodic 正以“AI科学家+自动化实验室”直奔“做”阵营，威胁等级高；其融资规模会抬高投资人对材料 AI 公司实验闭环和资本效率的期待。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-011",
+    "module": "competitor",
+    "title": "Dunia补齐科学商业顾问",
+    "content": "Dunia 于 2026-05-07 宣布成立科学顾问委员会和商业顾问委员会，共引入 8 位来自学术、企业经营、规模化运营和计算科学领域的专家。公司称顾问团队将帮助其把 AI 和自主实验平台扩展为工业级材料生产系统。",
+    "source": "Dunia",
+    "source_url": "https://dunia.ai/press/dunia-names-world-leading-experts-to-advisory-boards-to-accelerate-ai-native-materials-engineering",
+    "source_date": "2026-05-07",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "Dunia 正补齐从科研到商业规模化的组织能力，威胁等级中；这提示鸿之微的 AI 转型不能只补模型人才，也要补工业交付和商业化人才。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-012",
+    "module": "competitor",
+    "title": "Schrödinger发布Bunsen计划",
+    "content": "Schrödinger 于 2026-05-05 发布一季度业绩，并宣布计划在夏季推出 Bunsen 早期访问版本。Bunsen 被定义为 agentic AI co-scientist，可自主执行复杂分子发现工作流，公司称其材料科学和治疗团队已在内部使用 Bunsen 提升研发效率。",
+    "source": "Schrödinger Investor Relations",
+    "source_url": "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-First-Quarter-2026-Financial-Results/default.aspx",
+    "source_date": "2026-05-05",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "product_matrix",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "Schrödinger 正从“传统科研/仿真”阵营补 AI Agent，威胁等级高；这是与鸿之微最相似的路径，说明仿真软件公司补 Agent 的窗口期正在快速收窄。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-competitor-013",
+    "module": "competitor",
+    "title": "Lila强化自主科学叙事",
+    "content": "Lila Sciences 于 2026-04-26 发布文章，称 2026 年正在出现科学领域的“Deep Blue moment”。文章强调 Lila 正构建可自主执行科学方法的系统，包括生成假设、设计实验、运行物理实验室并从结果中迭代学习。",
+    "source": "Lila Sciences",
+    "source_url": "https://www.lila.ai/news/scientific-superintelligence-the-deep-blue-moment",
+    "source_date": "2026-04-26",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "Lila 已坚定站在“做”阵营，威胁等级中；其叙事更宏大但较泛，鸿之微应在材料专用仿真引擎和工业场景深度上形成差异化。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-001",
+    "module": "policy_capital",
+    "title": "资本市场继续提包容性",
+    "content": "证监会主席吴清于 2026-05-22 表示，将在“十五五”时期研究推出更多深化包容性改革、推动资本市场高质量发展的具体举措。报道同时提到，近期深化创业板改革、优化再融资机制，为优质企业做优做强提供政策机遇和发展支撑。",
+    "source": "中国证监会 / 经济参考报",
+    "source_url": "https://www.csrc.gov.cn/shanxi/c106408/c7634252/content.shtml",
+    "source_date": "2026-05-22",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "business_model"
+    ],
+    "strength": "medium",
+    "implication": "对 C 轮融资偏利好，资本市场包容性改革仍在延续，但鸿之微仍需把“硬科技+商业收入+研发投入”三项指标做实。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-002",
+    "module": "policy_capital",
+    "title": "AI材料交付获产业验证",
+    "content": "Kemira 与 CuspAI 于 2026-05-21 宣布，用生成式 AI 设计用于去除饮用水和工艺水中 PFAS 的新材料。项目交付 5000 多个带完整性质数据的新材料设计，并筛选出约 20 个优先候选进入进一步开发和测试。",
+    "source": "Kemira",
+    "source_url": "https://www.kemira.com/news-and-stories/newsroom/releases/new-ai-designed-materials-show-promising-potential-to-remove-forever-chemicals-from-drinking-water-in-industry-first-breakthrough/",
+    "source_date": "2026-05-21",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "product_matrix",
+      "business_model"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资是利好，可作为“AI 材料发现正在被产业客户采购”的海外对标，但也要求鸿之微证明自己不只是软件工具。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-003",
+    "module": "policy_capital",
+    "title": "Genesis获1.2亿美元前款",
+    "content": "Incyte 与 Genesis Molecular AI 于 2026-05-20 扩大战略合作，用 Incyte 的专有实验数据训练 Genesis 的 GEMS 平台。Genesis 将获得 1.2 亿美元前期对价，并有机会获得开发、监管、销售里程碑付款及销售分成。",
+    "source": "Incyte Investor Relations",
+    "source_url": "https://investor.incyte.com/news-releases/news-release-details/incyte-and-genesis-expand-molecular-ai-collaboration-accelerate",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "business_model",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资是强利好，说明“产业数据+AI平台+成果里程碑”可支撑高额交易，对鸿之微的客户真实数据资产估值有直接参考意义。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-004",
+    "module": "policy_capital",
+    "title": "Dunia规划2.8亿欧元实验设施",
+    "content": "Dunia Innovations 于 2026-05-20 披露规划建设 6000 平方米、2.8 亿欧元的 Berlin GigaLab，用于工业化 AI 驱动材料发现。该设施将整合自主实验、AI 设计、数字仿真和工业级表征，服务电池、半导体、催化剂等方向。",
+    "source": "Tech.eu",
+    "source_url": "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/",
+    "source_date": "2026-05-20",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资偏利好，海外资本正在为“AI+自动化实验+材料交付”买单，但也会抬高投资人对实验闭环能力的要求。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-005",
+    "module": "policy_capital",
+    "title": "广东放宽部分数据出境",
+    "content": "广东省于 2026-05-15 发布中国（广东）自由贸易试验区数据出境管理负面清单及管理办法。政策解读称，负面清单外的数据出境可免予申报安全评估、订立个人信息出境标准合同或通过个人信息保护认证。",
+    "source": "网信广东 / 湛江市人民政府转载",
+    "source_url": "https://www.zhanjiang.gov.cn/zwgk/zwzt/szzf/zcyjd/content/mpost_2179369.html",
+    "source_date": "2026-05-16",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "business_process",
+      "business_model"
+    ],
+    "strength": "medium",
+    "implication": "对国际合作和未来出海是利好，但鸿之微的 1 亿+材料数据和产业客户数据必须先完成分类分级，避免把核心产业数据误判为可自由出境数据。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-006",
+    "module": "policy_capital",
+    "title": "Recursive高估值融资",
+    "content": "Recursive Superintelligence Ltd. 于 2026-05-13 宣布完成超过 6.5 亿美元融资，投资方包括 GV、Greycroft、AMD Ventures 和 NVIDIA。S&P Capital IQ 披露其投后估值为 46.5 亿美元。",
+    "source": "S&P Capital IQ / MarketScreener",
+    "source_url": "https://www.marketscreener.com/news/recursive-superintelligence-ltd-announced-that-it-has-received-650-million-in-funding-from-gv-mana-ce7f5bdcd18df423",
+    "source_date": "2026-05-12",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "tech_investment"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资是情绪利好，显示资本仍愿意为“自动化科研/自我改进 AI”给高估值，但鸿之微需把材料场景收入与数据壁垒讲清楚，避免被视为普通模型公司。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-007",
+    "module": "policy_capital",
+    "title": "广州支持AI+前沿新材料",
+    "content": "广州市人工智能产业发展办公室于 2026-05-11 印发《广州市人工智能产业2026年工作要点》。文件提出发布不少于 20 个“AI+未来产业”应用场景，重点支持 AI 技术在智能无人系统、具身智能、细胞与基因、前沿新材料等领域的应用与融合发展，并提出“创业投资+科技信贷+财政补助”的联动机制。",
+    "source": "广州市发展和改革委员会",
+    "source_url": "https://fgw.gz.gov.cn/gkmlpt/content/10/10805/post_10805794.html",
+    "source_date": "2026-05-11",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资是利好，地方政策正在把 AI+前沿新材料列为明确场景，鸿之微可将融资用途包装为“垂类模型+产业数据空间+应用示范”。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-008",
+    "module": "policy_capital",
+    "title": "AI伦理审查试点启动",
+    "content": "中国于 2026-05-10 启动人工智能伦理审查和服务试点。试点将在国家人工智能产业创新应用先导区所在省级地区先行开展，任务包括完善省级 AI 科技伦理审查规则、建设伦理审查服务中心、形成技术标准和报告机制。",
+    "source": "中国政府网 / 新华社",
+    "source_url": "https://english.www.gov.cn/news/202605/10/content_WS69fff23ac6d00ca5f9a0adba.html",
+    "source_date": "2026-05-10",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "business_process",
+      "financing",
+      "tech_investment"
+    ],
+    "strength": "medium",
+    "implication": "属于必须提前规避的合规风险，材料 Agent 若进入自动决策、实验建议和客户研发流程，应建立伦理审查、责任边界和人工复核机制。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-009",
+    "module": "policy_capital",
+    "title": "AI智能体政策框架发布",
+    "content": "中国有关部门于 2026-05-08 发布促进 AI 智能体规范应用和创新发展的实施指南。文件将智能体定义为具备自主感知、记忆、决策、交互和执行能力的系统，并提出安全可控、规范有序、创新驱动和应用牵引等原则，覆盖科学研究和工业发展等场景。",
+    "source": "中国政府网 / 新华社",
+    "source_url": "https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html",
+    "source_date": "2026-05-08",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资偏利好，同时带有合规约束；鸿之微“材料科学 Agent”叙事更符合政策语言，但必须同步建立安全可控、标准协议和应用备案思路。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-010",
+    "module": "policy_capital",
+    "title": "Periodic洽谈5亿美元融资",
+    "content": "Forbes 于 2026-05-07 报道，Periodic Labs 正在洽谈至少 5 亿美元融资，估值约 75 亿美元。报道称公司希望通过自动化实验室运行大量物理和化学实验，快速迭代发现新材料。",
+    "source": "Forbes",
+    "source_url": "https://www.forbes.com/sites/iainmartin/2026/05/07/former-openai-researcher-to-raise-500-million-for-ai-science-startup/",
+    "source_date": "2026-05-07",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "tech_investment",
+      "product_matrix"
+    ],
+    "strength": "strong",
+    "implication": "对 C 轮融资是利好但也抬高门槛，AI4S 资本热度仍高，投资人会追问鸿之微是否具备从软件、数据到实验闭环的扩展路径。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-011",
+    "module": "policy_capital",
+    "title": "清朗行动整治AI乱象",
+    "content": "中央网信办于 2026-04-30 部署开展为期 4 个月的“清朗·整治AI应用乱象”专项行动。第一阶段重点整治未履行大模型备案登记、安全审核能力不足、训练语料安全、AI 数据投毒、生成合成内容标识落实不到位、滥用 AI 技术和开源模型安全管理不到位等问题。",
+    "source": "中央网络安全和信息化委员会办公室",
+    "source_url": "https://www.cac.gov.cn/2026-04/30/c_1779289298718765.htm",
+    "source_date": "2026-04-30",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "business_process",
+      "financing",
+      "tech_investment"
+    ],
+    "strength": "strong",
+    "implication": "属于必须提前规避的合规风险，C 轮尽调前应准备模型备案、训练数据来源、客户数据授权、生成内容标识和开源模型使用清单。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-05-25-policy-012",
+    "module": "policy_capital",
+    "title": "地方加速创业板改革落地",
+    "content": "辽宁省于 2026-04-28 举办创业板改革政策宣讲暨推动上市公司高质量发展活动。活动聚焦第四套上市标准、地方政府信息推送机制、上市后备企业培育和多元化融资渠道，邀请深交所专家面向拟上市企业、券商机构和政府部门进行政策宣介。",
+    "source": "辽宁省人民政府",
+    "source_url": "https://www.ln.gov.cn/web/zwgkx/zfld/zzx_139125/hdbd/2026042909213537586/index.shtml",
+    "source_date": "2026-04-29",
+    "collected_date": "2026-05-25",
+    "impact_tags": [
+      "financing",
+      "business_model"
+    ],
+    "strength": "medium",
+    "implication": "对未来资本化路径偏利好，说明创业板第四套标准进入地方落地阶段；鸿之微应提前对照收入、研发投入、市值和地方推荐机制设计 C 轮后上市路线图。",
+    "status": "active"
+  }
+]
