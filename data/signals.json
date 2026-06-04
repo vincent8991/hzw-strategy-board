@@ -1,13 +1,65 @@
 [
   {
-    "id": "sig-2026-05-25-tech-001",
+    "id": "sig-2026-06-04-tech-001",
     "module": "tech_trend",
-    "title": "双 Agent 生成本构模型",
+    "title": "科学Agent推理仍不稳",
+    "content": "Helmholtz-Zentrum Berlin 于 2026-06-01 发布新闻，介绍 Corral 基准对 AI 科学 Agent 的评估。该研究分析了 25,000 多次 Agent 运行，覆盖分子模拟、材料数据分析、光谱结构解析和化学假设测试等 8 个科学领域，结论是部分系统能产出结果但不一定具备可靠科学推理。",
+    "source": "Helmholtz-Zentrum Berlin",
+    "source_url": "https://www.helmholtz-berlin.de/pubbin/news_seite?nid=34086&seitenid=&sprache=en",
+    "source_date": "2026-06-01",
+    "collected_date": "2026-06-04",
+    "impact_tags": [
+      "tech_investment",
+      "product_matrix",
+      "business_process"
+    ],
+    "strength": "strong",
+    "implication": "属于鸿之微应自研，材料 Agent 的验证器、物理约束、仿真校验和人工复核机制不能外包给通用 Agent。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-06-04-tech-002",
+    "module": "tech_trend",
+    "title": "Codex增强电脑操作能力",
+    "content": "OpenAI 于 2026-05-29 在 ChatGPT Release Notes 中发布 Codex 更新，新增 Windows Computer Use、远程控制、Codex Profiles 和更好的浏览器稳定性。企业版说明中提到 Windows Computer Use 和远程控制默认关闭，需联系 OpenAI 开通。",
+    "source": "OpenAI Help Center",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_date": "2026-05-29",
+    "collected_date": "2026-06-04",
+    "impact_tags": [
+      "tech_investment",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "属于可直接采购或调用，通用电脑操作和远程执行能力可外采，鸿之微应把自研集中在材料工具协议和实验/仿真结果可信闭环。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-06-04-tech-003",
+    "module": "tech_trend",
+    "title": "Qwen强化并行Agent界面",
+    "content": "Qwen Code 于 2026-05-28 发布周更新，新增 Parallel Agent Panel、默认自动记忆、Worktree Phase D 等功能。更新强调多个 Agent 并发运行时可在紧凑面板中显示状态、支持键盘导航和实时进度，并继续推进隔离 worktree 能力。",
+    "source": "Qwen Code Docs",
+    "source_url": "https://qwenlm.github.io/qwen-code-docs/en/blog/weekly-update-2026-05-28/",
+    "source_date": "2026-05-28",
+    "collected_date": "2026-06-04",
+    "impact_tags": [
+      "tech_investment",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "属于等待开源成熟，通用多 Agent 编排和隔离 worktree 可借鉴开源实现，鸿之微不宜重复造通用 harness。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-06-04-tech-004",
+    "module": "tech_trend",
+    "title": "双Agent生成物理模型",
     "content": "arXiv 于 2026-05-22 发布论文，提出用 Creator agent 生成材料本构模型，再由 Inspector agent 按九类物理约束审查并反馈修改。论文在脑组织、实验橡胶和合成橡胶数据上测试，显示加入 Inspector 后，导出的模型物理约束满足率提升。",
     "source": "arXiv",
     "source_url": "https://arxiv.org/abs/2605.23754",
     "source_date": "2026-05-22",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
@@ -18,48 +70,48 @@
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-002",
+    "id": "sig-2026-06-04-tech-005",
     "module": "tech_trend",
-    "title": "Gemini 3.5 强化长程 Agent",
-    "content": "Google 于 2026-05-19 发布 Gemini 3.5 Flash，强调面向复杂 agentic workflows、长程任务、代码和工具调用。官方称其可结合 Antigravity harness 执行多步工作流，并支持并行子 Agent 完成复杂任务。",
+    "title": "Gemini 3.5强化长程Agent",
+    "content": "Google 于 2026-05-19 发布 Gemini 3.5，称其面向复杂 agentic workflows、长程任务、代码和工具调用。官方称 Gemini 3.5 Flash 在 Terminal-Bench 2.1、GDPval-AA、MCP Atlas 等 Agent 和工具调用相关基准上较前代提升，并可通过 Gemini API、AI Studio、Antigravity 和 Gemini Enterprise 使用。",
     "source": "Google 官方博客",
     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
     "source_date": "2026-05-19",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix"
     ],
     "strength": "strong",
-    "implication": "属于可直接采购或调用，通用模型大脑不宜自研，应把投入集中在材料任务分解和工具调用可靠性上。",
+    "implication": "属于可直接采购或调用，通用模型大脑不宜自研，应把投入集中在材料任务分解、工具调用可靠性和结果验证上。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-003",
+    "id": "sig-2026-06-04-tech-006",
     "module": "tech_trend",
-    "title": "Gemini 托管 Agent 沙箱上线",
-    "content": "Google 于 2026-05-19 推出 Gemini API Managed Agents，允许开发者通过 API 启动可推理、调用工具、执行代码的隔离 Linux 环境。该能力支持持久文件状态、AGENTS.md 和 SKILL.md，用于定义可版本化的自定义 Agent。",
+    "title": "Gemini托管Agent上线",
+    "content": "Google 于 2026-05-19 推出 Gemini API Managed Agents，可通过一次 API 调用启动能推理、调工具、执行代码的隔离临时 Linux 环境。该能力由 Antigravity agent 驱动，支持自定义 instructions、skills、data，并可用 AGENTS.md 和 SKILL.md 定义版本化 Agent。",
     "source": "Google 官方博客",
     "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api/",
     "source_date": "2026-05-19",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "business_process"
     ],
     "strength": "strong",
-    "implication": "属于可直接采购或调用，沙箱、会话状态和基础 harness 可外采，自研重点应放在 Nanodcal/RESCU/MOMAP 的工具协议层。",
+    "implication": "属于可直接采购或调用，沙箱、会话状态和基础 harness 可外采，自研重点应放在 Nanodcal、RESCU、MOMAP 的工具协议层。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-004",
+    "id": "sig-2026-06-04-tech-007",
     "module": "tech_trend",
-    "title": "Gemini for Science 发布",
+    "title": "Gemini for Science发布",
     "content": "Google 于 2026-05-19 发布 Gemini for Science，包含 Hypothesis Generation、Computational Discovery、Literature Insights 等实验工具。其 Science Skills 集成 UniProt、AlphaFold Database、AlphaGenome API、InterPro 等科学数据库和工具，面向科研工作流加速。",
     "source": "Google 官方博客",
     "source_url": "https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/",
     "source_date": "2026-05-19",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
@@ -70,14 +122,14 @@
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-005",
+    "id": "sig-2026-06-04-tech-008",
     "module": "tech_trend",
-    "title": "Co-Scientist 论文发布",
+    "title": "Co-Scientist论文发表",
     "content": "Nature 于 2026-05-19 发布 Co-Scientist 论文，该系统是基于 Gemini 的多 Agent 科学假设生成系统。系统包含生成、批判、排序、演化等机制，并在药物再定位、靶点发现和抗菌耐药机制解释中做了实验验证。",
     "source": "Nature",
     "source_url": "https://www.nature.com/articles/s41586-026-10644-y",
     "source_date": "2026-05-19",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix"
@@ -87,32 +139,49 @@
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-006",
+    "id": "sig-2026-06-04-tech-009",
     "module": "tech_trend",
-    "title": "ERA 自动生成科研代码",
-    "content": "Nature 于 2026-05-19 发布 ERA 论文，系统使用 LLM 和 Tree Search 创建专家级科研软件，以优化给定质量指标。Google Research 同日说明 ERA 已用于 Computational Discovery，并可搜索文献、写代码、组合方法和评估结果。",
-    "source": "Nature / Google Research",
-    "source_url": "https://www.nature.com/articles/s41586-026-10658-6",
-    "source_date": "2026-05-19",
-    "collected_date": "2026-05-25",
+    "title": "Qumus完成量子材料实验",
+    "content": "arXiv 于 2026-05-18 发布 Qumus 论文，提出一个具身、多模态、多 Agent 的量子材料实验系统。系统在机器人迷你实验室中完成二维材料制备、纳米加工、石墨烯创造、范德华堆叠器件制备和场效应晶体管实验，并具备自动纠错和闭环实验能力。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.18407",
+    "source_date": "2026-05-18",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
       "business_process"
     ],
     "strength": "strong",
-    "implication": "属于等待开源成熟，鸿之微可先借鉴“代码生成 + 自动评估 + 搜索优化”的范式，用于仿真流程和材料筛选脚本生成。",
+    "implication": "属于鸿之微应自研，若目标是“交付实验成果”，必须规划工具层到智能实验层的接口，而不只是把仿真软件包装成 Agent。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-007",
+    "id": "sig-2026-06-04-tech-010",
     "module": "tech_trend",
-    "title": "ColPackAgent 接入 MCP",
+    "title": "Code作为Agent Harness",
+    "content": "arXiv 于 2026-05-18 发布《Code as Agent Harness》，提出把代码视为 Agent 推理、行动、环境建模和执行验证的统一基础设施。论文将 harness 分为接口、机制和扩展三层，讨论规划、记忆、工具使用、反馈控制、多 Agent 协作和可验证执行。",
+    "source": "arXiv",
+    "source_url": "https://arxiv.org/abs/2605.18747",
+    "source_date": "2026-05-18",
+    "collected_date": "2026-06-04",
+    "impact_tags": [
+      "tech_investment",
+      "business_process"
+    ],
+    "strength": "medium",
+    "implication": "属于等待开源成熟，harness 的通用工程模式可借鉴，但材料仿真执行、结果校验和异常恢复应自研成专用协议。",
+    "status": "active"
+  },
+  {
+    "id": "sig-2026-06-04-tech-011",
+    "module": "tech_trend",
+    "title": "ColPackAgent接入MCP",
     "content": "arXiv 于 2026-05-15 发布 ColPackAgent，提出用 MCP tool server 暴露 Monte Carlo 模拟工具，并用 agent skill 固化胶体堆积模拟流程。论文显示，通用 LLM Agent 若缺少领域工具和工作流约束，容易停留在描述流程而非实际执行。",
     "source": "arXiv",
     "source_url": "https://arxiv.org/abs/2605.15625",
     "source_date": "2026-05-15",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
@@ -123,108 +192,91 @@
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-008",
+    "id": "sig-2026-06-04-tech-012",
     "module": "tech_trend",
-    "title": "ML 势函数指导超高温陶瓷",
-    "content": "arXiv 于 2026-05-15 发布论文，提出用机器学习原子间势函数指导超难熔多组分陶瓷共晶点判断。该方法在 Ti-B-C 体系中验证，核心是用接近 ab initio 精度的神经网络势函数处理液相场景。",
+    "title": "PRISMat生成晶体表面",
+    "content": "arXiv 于 2026-05-15 发布 PRISMat，提出一种面向晶体 slab 生成的 policy-driven、permutation-invariant 自回归模型。论文称该模型比 LLM 更低成本、更适合高通量材料生成任务，并在 cleavage energy 与 work function 目标上降低误差。",
     "source": "arXiv",
-    "source_url": "https://arxiv.org/abs/2605.16091",
+    "source_url": "https://arxiv.org/abs/2605.16612",
     "source_date": "2026-05-15",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix"
     ],
     "strength": "medium",
-    "implication": "属于等待开源成熟，鸿之微应观察特定材料体系的 ML 势函数应用，把自研工具用于校准和验证。",
+    "implication": "属于等待开源成熟，材料生成不必完全依赖通用大模型，鸿之微应关注轻量专用模型与自研仿真引擎的组合。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-009",
+    "id": "sig-2026-06-04-tech-013",
     "module": "tech_trend",
-    "title": "Rongzai Agent 自动精修中子衍射",
-    "content": "arXiv 于 2026-05-13 发布 Rongzai Agent，系统结合 LLM、专门知识库和 GSAS-II 精修引擎，自动完成中子衍射 Rietveld 精修。论文称该 Agent 已部署在中国散裂中子源，并开放外部注册。",
+    "title": "Lang2MLIP自动开发势函数",
+    "content": "arXiv 于 2026-05-14 发布 Lang2MLIP，提出用多 Agent 框架把自然语言输入转化为端到端机器学习原子间势函数开发流程。系统让决策 Agent 根据数据集、模型、评估结果和执行日志自动选择下一步动作，并在 SEI 多组分界面体系上进行评估。",
     "source": "arXiv",
-    "source_url": "https://arxiv.org/abs/2605.13911",
-    "source_date": "2026-05-13",
-    "collected_date": "2026-05-25",
+    "source_url": "https://arxiv.org/abs/2605.14527",
+    "source_date": "2026-05-14",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
       "business_process"
     ],
     "strength": "strong",
-    "implication": "属于鸿之微应自研，这是“专业软件 + 知识库 + Agent 调度”的直接范例，适合映射到自研仿真引擎。",
+    "implication": "属于鸿之微应自研，自动势函数开发直接贴近材料计算产品升级，应成为工具层与 Agent 层结合的重点方向。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-010",
+    "id": "sig-2026-06-04-tech-014",
     "module": "tech_trend",
-    "title": "MatterSim-MT 多任务材料模型",
-    "content": "Microsoft Research 于 2026-05-12 介绍 MatterSim-MT，arXiv 论文发布日期为 2026-05-08。该模型预训练于 3500 万个第一性原理标注结构，覆盖能量、力、应力、Bader 电荷、磁矩、Born 有效电荷和介电矩阵等多类性质。",
+    "title": "MatterSim-MT多任务材料模型",
+    "content": "Microsoft Research 于 2026-05-12 介绍 MatterSim-MT，并同步说明 MatterSim-v1 推理加速与 LAMMPS 集成。MatterSim-MT 预训练于 3500 万个第一性原理标注结构，覆盖能量、力、应力、Bader 电荷、磁矩、Born 有效电荷和介电矩阵等多类性质。",
     "source": "Microsoft Research",
     "source_url": "https://www.microsoft.com/en-us/research/blog/advancing-ai-for-materials-with-mattersim-experimental-synthesis-faster-simulation-and-multi-task-models/",
     "source_date": "2026-05-12",
-    "collected_date": "2026-05-25",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
       "product_matrix",
       "financing"
     ],
     "strength": "strong",
-    "implication": "属于等待开源成熟并自研适配，通用材料基础模型可外部跟踪，但高精度数据、微调和验证闭环要靠自研仿真引擎。",
+    "implication": "属于等待开源成熟并自研适配，通用材料基础模型可外部跟踪，但高精度数据、微调和验证闭环要依赖自研仿真引擎。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-011",
+    "id": "sig-2026-06-04-tech-015",
     "module": "tech_trend",
-    "title": "SLayerGen 生成层状晶体",
-    "content": "arXiv 于 2026-05-07 发布 SLayerGen，用于生成满足任意空间群或层群约束的晶体结构。论文重点面向二维超导、薄膜半导体、催化表面等 diperiodic materials，并提出层群对称性的表示和评估方法。",
-    "source": "arXiv",
-    "source_url": "https://arxiv.org/abs/2605.08262",
-    "source_date": "2026-05-07",
-    "collected_date": "2026-05-25",
+    "title": "Qwen开放Agent Skills",
+    "content": "Qwen Code Docs 于 2026-05-06 更新 Agent Skills 文档，说明 Skill 可通过 SKILL.md 扩展 Agent 能力，并支持个人、项目和扩展 Skill。文档强调 Skill 可按路径触发、包含支持文件、被团队共享和调试。",
+    "source": "Qwen Code Docs",
+    "source_url": "https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/",
+    "source_date": "2026-05-06",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
-      "product_matrix"
+      "business_process"
     ],
     "strength": "medium",
-    "implication": "属于等待开源成熟，若鸿之微切入二维材料、薄膜和表面催化，应把层群约束纳入生成模型评估体系。",
+    "implication": "属于等待开源成熟，通用 Skill 机制可借鉴，但鸿之微应自研材料计算 Skill 的结构、权限和验证标准。",
     "status": "active"
   },
   {
-    "id": "sig-2026-05-25-tech-012",
+    "id": "sig-2026-06-04-tech-016",
     "module": "tech_trend",
-    "title": "电子描述符进入逆向设计",
-    "content": "arXiv 于 2026-05-02 发布论文，提出联合生成晶体结构和局域电子描述符的扩散框架。论文使用 Bader 电荷和 atomic DOS 作为代表性描述符，在带隙和形成能条件生成任务上提升结构有效性和目标命中。",
+    "title": "LLM-ADAM筛查打印异常",
+    "content": "arXiv 于 2026-05-05 发布 LLM-ADAM，用于增材制造打印前 G-code 异常检测。系统将任务拆成 Extractor-LLM、Reference-LLM 和 Judge-LLM 三个角色，并在 200 个 FFF G-code 样本上达到高于单 LLM 基线的准确率。",
     "source": "arXiv",
-    "source_url": "https://arxiv.org/abs/2605.01286",
-    "source_date": "2026-05-02",
-    "collected_date": "2026-05-25",
+    "source_url": "https://arxiv.org/abs/2605.03328",
+    "source_date": "2026-05-05",
+    "collected_date": "2026-06-04",
     "impact_tags": [
       "tech_investment",
-      "product_matrix"
+      "product_matrix",
+      "business_process"
     ],
     "strength": "medium",
-    "implication": "属于鸿之微应自研，电子结构描述符正好来自第一性原理计算，应作为鸿之微材料生成 Agent 的差异化数据资产。",
-    "status": "active"
-  },
-  {
-    "id": "sig-2026-05-25-tech-013",
-    "module": "tech_trend",
-    "title": "DeepSeek 缓存命中价格下调",
-    "content": "DeepSeek API 文档显示，V4 系列支持 1M 上下文、384K 最大输出、JSON Output 和 Tool Calls。其定价页注明，所有模型的输入缓存命中价格自 2026-04-26 12:15 UTC 起降至发布价的十分之一。",
-    "source": "DeepSeek API Docs",
-    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-    "source_date": "2026-04-26",
-    "collected_date": "2026-05-25",
-    "impact_tags": [
-      "tech_investment",
-      "business_process",
-      "business_model"
-    ],
-    "strength": "strong",
-    "implication": "属于可直接采购或调用，长文献、仿真日志和客户资料分析应优先使用低成本模型路由，而不是自研通用大模型。",
+    "implication": "属于鸿之微应自研，材料 Agent 的可靠性来自任务拆解、规则参照和证据判定，适合迁移到仿真输入检查与实验方案审查。",
     "status": "active"
   },
   {
